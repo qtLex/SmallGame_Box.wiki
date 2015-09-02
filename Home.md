@@ -2,8 +2,8 @@
 ***
 
 * Описание используемых блоков и библиотек.
-  1. [Глобальные опции и переменные](GitHub.com)
-  2. [Сетка](GitHub.com)
-  3. [Кубы](GitHub.com)
-  4. [События](GitHub.com)
-  5. [Редактор](GitHub.com)
+  1. [Глобальные опции и переменные](GitHub.GlobalOptions)
+  2. [Сетка](GitHub.Grid)
+  3. [Кубы](GitHub.Box)
+  4. [События](GitHub.Events)
+  5. [Редактор](GitHub.Editor)
